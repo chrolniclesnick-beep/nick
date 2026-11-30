@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio | My Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">My<span>Portfolio</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="indexNick.html">Homepage</a></li>
+        <li><a href="biodataNick.html">My Biodata</a></li>
+        <li><a href="portfolioNick.html" class="active">My Portfolio</a></li>
+        <li><a href="videoNick.html">My Video</a></li>
+        <li><a href="comment.html">Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="glass-card">
+      <div class="page-header">
+        <h1>My Portfolio</h1>
+        <p>Senarai kemahiran teknikal serta koleksi projek dan tugasan pilihan saya.</p>
+      </div>
+
+      <!-- SKILLS & INTERESTS SECTION -->
+      <h2 class="section-title">Kemahiran &amp; Kepakaran (Skills)</h2>
+      <div class="skills-grid">
+        <div class="skill-bar-box">
+          <div class="skill-header">
+            <span>HTML5 &amp; CSS3</span>
+            <span>90%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 90%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-box">
+          <div class="skill-header">
+            <span>JavaScript &amp; Interactivity</span>
+            <span>80%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 80%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-box">
+          <div class="skill-header">
+            <span>UI/UX &amp; Graphic Design</span>
+            <span>85%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 85%;"></div>
+          </div>
+        </div>
+
+        <div class="skill-bar-box">
+          <div class="skill-header">
+            <span>Video Editing &amp; 3D Multimedia</span>
+            <span>82%</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 82%;"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECTS SECTION -->
+      <h2 class="section-title">Projek &amp; Karya (Projects)</h2>
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Semua Projek</button>
+     </div>
+
+      <div class="portfolio-grid">
+        <!-- Projek 1 -->
+        <article class="project-card" data-category="web">
+          <img
+            src="project1.jpg"
+            alt="Projek 1"
+            class="project-thumb"
+            onerror="this.srcdata:im='age/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22200%22><rect width=%22400%22 height=%22200%22 fill=%22%234a1268%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff9ec7%22 font-family=%22sans-serif%22 font-size=%2220%22>Gambar Projek 1</text></svg>'"
+          >
+          <div class="project-body">
+            <span class="project-tag">Augmented Reality </span>
+            <h3> Buku Cerita Berasaskan Cerita Rakyat Borneo</h3>
+            <p>Asal Usul Sompoton (WebAR Storybook) — Buku cerita rakyat Borneo interaktif yang menghidupkan watak Aki, Odu, kijang kecil Borneo, dan burung ajaib melalui diorama 3D WebAR tanpa muat turun aplikasi. Dilengkapi audio serta sari kata tiga bahasa (Bahasa Melayu, Inggeris, dan Kadazandusun) bagi menjadikan warisan cerita lebih menarik dan mudah difahami.</p>
+          </div>
+        </article>
+
+        <!-- Projek 2 -->
+        <article class="project-card" data-category="multimedia">
+          <img
+            src="project2.jpg"
+            alt="Projek 2"
+            class="project-thumb"
+            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22200%22><rect width=%22400%22 height=%22200%22 fill=%22%235d145c%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff9ec7%22 font-family=%22sans-serif%22 font-size=%2220%22>Gambar Projek 2</text></svg>'"
+          >
+          <div class="project-body">
+            <span class="project-tag">APK </span>
+            <h3>Tamu Gadang (Dia Go Rojak) </h3>
+            <p>Merupakan sebuah projek yang menggalakan pelajar untuk mengusahakan perniagaan sendiri menerusi subjek ini.Kami memilih rojak buah sebagai perniagaan utama kami.Pelajar dapat memahami serta mendapat pengalaman tentang sedikit sebanyak dunia perniagaan dalam tempoh masa yang singkat.Termasukalh pengurusan kewangan untuk menjalankan operasi perniagaan , proses perniagaan dan hasil perniagaan di bawah pengurusan pelajar sendiri mengikut kehendak tenaga pengajar.</p>
+          </div>
+        </article>
+
+        <!-- Projek 3 -->
+        <article class="project-card" data-category="web">
+          <img
+            src="project3.jpg"
+            alt="Projek 3"
+            class="project-thumb"
+            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22200%22><rect width=%22400%22 height=%22200%22 fill=%22%236e1348%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff9ec7%22 font-family=%22sans-serif%22 font-size=%2220%22>Gambar Projek 3</text></svg>'"
+          >
+          <div class="project-body">
+            <span class="project-tag">IOT</span>
+            <h3>IOT Dalam Industri Pertahanan Marin</h3>
+            <p>Sistem Pemantauan Keselamatan Maritim Berasaskan IoT — Projek pemantauan pintar yang memfokuskan keselamatan perairan laut serta pengesanan awal kemasukan objek atau benda asing yang menghampiri kawasan tebing laut. Melalui integrasi penderia dan rangkaian komunikasi Internet of Things (IoT), sistem ini membantu mempercepatkan pemantauan keadaan persekitaran serta memberi amaran awal bagi mengurangkan risiko keselamatan maritim.</p>
+          </div>
+        </article>
+
+         <!-- Projek 4 -->
+        <article class="project-card" data-category="web">
+          <img
+            src="project4.jpg"
+            alt="Projek 4"
+            class="project-thumb"
+            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22200%22><rect width=%22400%22 height=%22200%22 fill=%22%236e1348%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff9ec7%22 font-family=%22sans-serif%22 font-size=%2220%22>Gambar Projek 3</text></svg>'"
+          >
+          <div class="project-body">
+            <span class="project-tag">Computer Network</span>
+            <h3>Kajian Kes Rangkaian Komputer: Sungai Miri</h3>
+            <p>Analisis Liputan Rangkaian & Pelan Penambahbaikan (Kajian Kes: Sungai Miri) — Projek rangkaian komputer yang mengkaji punca kelemahan isyarat dan liputan rangkaian di sekitar kawasan Sungai Miri. Melalui penilaian kekuatan isyarat serta faktor halangan geografi, projek ini mencadangkan langkah pencegahan dan penambahbaikan infrastruktur rangkaian seperti penempatan titik akses (access point) yang lebih optimum bagi memastikan sambungan komunikasi yang stabil.</p>
+          </div>
+        </article>
+
+         <!-- Projek 5 -->
+        <article class="project-card" data-category="web">
+          <img
+            src="project5.jpg"
+            alt="Projek 5"
+            class="project-thumb"
+            onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22200%22><rect width=%22400%22 height=%22200%22 fill=%22%236e1348%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23ff9ec7%22 font-family=%22sans-serif%22 font-size=%2220%22>Gambar Projek 3</text></svg>'"
+          >
+          <div class="project-body">
+            <span class="project-tag">He19 BOD Project</span>
+            <h3>Stock Trading Competition 8th Edision</h3>
+            <p>Pertandingan Stock Trading Peringkat Antarabangsa (Edisi ke-8) — Terlibat secara aktif dalam menyelenggara dan menyertai pertandingan simulasi perdagangan saham antarabangsa yang memasuki tahun ke-8 penganjurannya. Pengalaman ini mengasah kemahiran analisis pasaran, pembuatan keputusan pantas di bawah tekanan, pengurusan risiko, serta kerjasama dan penyelarasan dalam persekitaran persaingan antarabangsa.</p>
+          </div>
+        </article>
+
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 [Nama Penuh Anda] | IM22503 Multimedia Web Programming</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

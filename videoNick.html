@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Video | My Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">My<span>Portfolio</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="indexNick.html">Homepage</a></li>
+        <li><a href="biodataNick.html">My Biodata</a></li>
+        <li><a href="portfolioNick.html">My Portfolio</a></li>
+        <li><a href="videoNick.html" class="active">My Video</a></li>
+        <li><a href="comment.html">Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="glass-card">
+      <div class="page-header">
+        <h1>My Video</h1>
+        <p>Paparan video pengenalan atau sorotan projek kreatif saya.</p>
+      </div>
+
+      <!-- KRITERIA WAJIB: VIDEO -->
+      <div class="video-wrapper">
+        <video id="portfolio-video" controls poster="assets/profile.jpg">
+          <!-- Letakkan fail video anda bernama my-video.mp4 dalam folder assets -->
+          <source src="my-video.mp4" type="video/mp4">
+          Pelayar anda tidak menyokong tag video HTML5.
+        </video>
+      </div>
+
+      <div class="video-controls-bar">
+        <button id="btn-play-pause" class="btn btn-primary">Play Video</button>
+        <button id="btn-mute" class="btn btn-outline">Mute</button>
+        <button id="btn-restart" class="btn btn-outline">Restart</button>
+      </div>
+
+      <div class="mini-box" style="max-width: 860px; margin: 0 auto;">
+        <h3>Tentang Video Ini</h3>
+        <p>
+          Rangkuman tentang sedikit sebanyak penglibatan event dan juga program sepanjang saya bergelar seorang pelajar UMSKAL.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 CHROLNICLES BIN THOMAS | IM22503 Multimedia Web Programming</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
